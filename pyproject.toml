@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cliseeker"
+version = "1.0.0"
+description = "Agent-native CLI harness generator: generate wrappers from specs, wrap existing tools as skills, audit and policy-check them."
+authors = [{name = "CyberBoy50 (Jahanzaib Yousaf)"}]
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+readme = "README.md"
+
+[project.scripts]
+cliseeker = "cliseeker.cli:entry"
+
+[tool.setuptools]
+packages = ["cliseeker"]
